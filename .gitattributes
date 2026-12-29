@@ -1,0 +1,6 @@
+# Windows line endings have to stay in the .bat, also in the ZIP
+*.bat -text
+*.exe binary
+*.elf binary
+*.bin binary
+*.smdh binary
